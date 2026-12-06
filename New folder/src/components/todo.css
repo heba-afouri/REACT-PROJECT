@@ -1,0 +1,53 @@
+body {
+  font-family: "Alexandria", "Cairo", sans-serif !important;
+}
+
+.iconButton {
+  transition: all 0.2s !important;
+}
+.iconButton:hover {
+  /* background-color: #c5c5c5 !important; */
+  box-shadow: 0px 3px 7px;
+}
+
+.todoCard {
+  transition: all 0.2s !important;
+}
+.todoCard:hover {
+  padding-bottom: 2px;
+  padding-top: 2px;
+}
+
+.todoListCard {
+  scrollbar-width: thin;
+  scrollbar-color: #cdb4db #f8f5fa;
+}
+
+.todoListCard::-webkit-scrollbar {
+  width: 8px;
+}
+
+.todoListCard::-webkit-scrollbar-track {
+  background: #f8f5fa;
+  border-radius: 8px;
+}
+
+.todoListCard::-webkit-scrollbar-thumb {
+  background-color: #cdb4db;
+  border-radius: 8px;
+}
+
+.todoListCard::-webkit-scrollbar-thumb:hover {
+  background-color: #b89cc9;
+}
+
+/* ======= CUSTOM FONTS ======== */
+
+@font-face {
+  font-family: "PlaywriteAUSAGuides-Regular";
+  src: url("/font/PlaywriteAUSAGuides-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* ======= // CUSTOM FONTS // ======== */
